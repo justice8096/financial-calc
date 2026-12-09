@@ -1,6 +1,6 @@
 ---
 name: financial-calc
-description: US financial calculations — tax brackets, Social Security, RMDs, and inflation projections
+description: "US financial calculations — tax brackets, Social Security, RMDs, and inflation projections"
 version: 0.1.0
 ---
 

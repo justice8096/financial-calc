@@ -1,0 +1,13 @@
+{
+  "name": "financial-calc",
+  "version": "1.0.0",
+  "description": "Helps Claude explain and code US retirement calculations: tax by bracket, Social Security claiming age, spousal benefits, required minimum distributions and inflation. Not financial advice.",
+  "author": {
+    "name": "Justice E. Chase",
+    "url": "https://github.com/justice8096"
+  },
+  "license": "CC0-1.0",
+  "homepage": "https://github.com/justice8096/financial-calc",
+  "repository": "https://github.com/justice8096/financial-calc",
+  "keywords": ["finance", "retirement", "taxes", "social-security", "rmd"]
+}
