@@ -29,7 +29,7 @@
     "planning"
   ],
   "author": "Justice E. Chase",
-  "license": "MIT",
+  "license": "CC0-1.0",
   "engines": {
     "node": ">=14.0.0"
   }

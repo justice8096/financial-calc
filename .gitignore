@@ -9,3 +9,6 @@ yarn-error.log*
 .env.*.local
 coverage/
 .nyc_output/
+
+# Directory edition build output
+dist/
